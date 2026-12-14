@@ -1,3 +1,5 @@
-import calculator as c
+#import calculator as c
 
-print(c.add(2,3))
+from calculator import add
+
+print(add(2,3))
